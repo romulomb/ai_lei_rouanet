@@ -1,8 +1,8 @@
 {
   "name": "Agente Lei Rouanet",
   "short_name": "Lei Rouanet",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/ai_lei_rouanet/",
+  "scope": "/ai_lei_rouanet/",
   "display": "standalone",
   "background_color": "#1f3a5f",
   "theme_color": "#1f3a5f",
